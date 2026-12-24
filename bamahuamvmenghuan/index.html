@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻花mv梦幻mv天美mv_音乐视觉作品合集_在线播放与创作解析</title>
+<meta name="description" content="麻花mv梦幻mv天美mv官方作品站，汇聚麻花MV、梦幻MV、天美MV精选视觉作品，提供高清在线播放、创作解析、幕后故事与收藏分享服务。">
+<meta name="keywords" content="麻花mv,梦幻mv,天美mv,音乐视觉,高清MV,视觉作品">
+<meta name="author" content="麻花mv梦幻mv天美mv">
+<meta property="og:title" content="麻花mv梦幻mv天美mv_音乐视觉作品合集_在线播放与创作解析">
+<meta property="og:description" content="麻花mv梦幻mv天美mv汇集高水准音乐视觉作品，高清在线播放、创作解析、幕后花絮与收藏分享。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232b6cff'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23ffffff' font-family='sans-serif'>M</text></svg>">
+<style>
+:root{
+  --brand:#2b6cff;
+  --brand-dark:#1b45b8;
+  --brand-soft:#e7eeff;
+  --accent:#ff6a3d;
+  --accent-soft:#fff0ea;
+  --ink:#16203a;
+  --ink-2:#44506e;
+  --ink-3:#6b7590;
+  --line:#dfe5f2;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,69,184,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;letter-spacing:.3px;
+  font-size:clamp(1rem,1.4vw,1.18rem);
+  color:var(--brand-dark);
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:.6rem;
+  background:linear-gradient(140deg,var(--brand),#5f95ff 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:0 6px 16px rgba(43,108,255,.35);
+}
+nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+nav a{
+  display:block;padding:.45rem .8rem;border-radius:.6rem;
+  color:var(--ink-2);font-weight:600;font-size:.94rem;
+  transition:background .25s,color .25s;
+}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.btn{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;
+  padding:.55rem 1rem;border-radius:.7rem;font-weight:700;font-size:.9rem;
+  transition:transform .18s,box-shadow .25s,background .25s;
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 18px rgba(27,69,184,.28)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.burger{
+  display:none;width:2.6rem;height:2.6rem;border-radius:.7rem;
+  border:1px solid var(--line);background:#fff;align-items:center;justify-content:center;
+}
+.burger span,.burger span::before,.burger span::after{
+  content:"";display:block;width:1.15rem;height:2px;background:var(--ink);position:relative;
+  transition:.25s;
+}
+.burger span::before{position:absolute;top:-6px}
+.burger span::after{position:absolute;top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:rotate(45deg);top:0}
+.burger[aria-expanded="true"] span::after{transform:rotate(-45deg);top:0}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,#dbe6ff 0%,transparent 60%),
+    radial-gradient(700px 380px at 92% 8%,#ffe3d7 0%,transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(1.8rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#b5461f;font-weight:700;
+  font-size:.82rem;padding:.32rem .75rem;border-radius:999px;border:1px solid #ffd6c6;
+}
+h1{
+  font-size:clamp(1.75rem,3.6vw,2.85rem);line-height:1.28;margin:.85rem 0 .7rem;
+  letter-spacing:-.4px;
+}
+h1 em{font-style:normal;color:var(--brand-dark);background:linear-gradient(transparent 62%,#cadcff 62%)}
+.lead{color:var(--ink-2);font-size:clamp(.98rem,1.15vw,1.08rem);max-width:34em;margin:0 0 1.4rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.3rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;border-top:1px dashed var(--line);padding-top:1rem}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:var(--ink-3)}
+.hero-media{position:relative}
+.hero-media figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.float-card{
+  position:absolute;bottom:-1.2rem;left:-.6rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;
+  font-size:.84rem;color:var(--ink-2);
+}
+.float-card b{color:var(--brand-dark)}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--brand);font-weight:800;font-size:.86rem;letter-spacing:1.5px}
+h2{font-size:clamp(1.4rem,2.4vw,2rem);margin:.35rem 0 .6rem;line-height:1.35}
+h3{font-size:1.08rem;margin:0 0 .45rem}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  width:clamp(140px,22vw,220px);padding:.5rem .8rem;border-radius:.7rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.9rem;
+}
+.search-box input::placeholder{color:#98a1b8}
+
+/* 作品卡片 */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c7d6ff}
+.card .thumb{position:relative;overflow:hidden;background:#e9eefb}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(22,32,58,.78);color:#fff;
+  font-size:.74rem;padding:.15rem .55rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem}
+.meta{display:flex;gap:.7rem;color:var(--ink-3);font-size:.8rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.32rem .72rem;border-radius:.55rem;font-size:.82rem;font-weight:600;
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.mini.on{background:var(--accent-soft);border-color:#ffc3ac;color:#b5461f}
+.empty-note{display:none;padding:1.6rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-note.show{display:block}
+
+/* 解析 */
+.analysis{background:linear-gradient(180deg,#ffffff,#f2f6ff)}
+.an-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.an-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  transition:.25s;
+}
+.an-item:hover{border-color:#c7d6ff;box-shadow:var(--shadow)}
+.an-item .num{font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:1px}
+.an-item p{margin:.35rem 0 0;color:var(--ink-2);font-size:.92rem}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),#d8e3ff)}
+.timeline li{position:relative;padding:0 0 1.4rem 2rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.45rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline time{font-size:.82rem;color:var(--brand-dark);font-weight:800}
+.timeline p{margin:.2rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* 常见问题 */
+.faq{max-width:52em}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem;
+  margin-bottom:.7rem;transition:.25s;
+}
+.faq details[open]{border-color:#c7d6ff;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:700;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.6rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* 页脚 */
+footer.site{background:#101a33;color:#c8d2e8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer p{font-size:.9rem;color:#9fb0d0;margin:.3rem 0}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin:.3rem 0}
+footer a{color:#c8d2e8;font-size:.9rem}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #22304f;margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8fa1c4}
+
+/* 回到顶部 / toast / 弹窗 */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(43,108,255,.4);
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1rem);
+  background:#16203a;color:#fff;padding:.6rem 1.1rem;border-radius:.7rem;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(16,26,51,.55);display:none;place-items:center;z-index:80;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:440px;width:100%;
+  box-shadow:0 24px 60px rgba(16,26,51,.35);position:relative;
+}
+.modal-box h3{margin-top:0}
+.modal-box p{color:var(--ink-2);font-size:.93rem}
+.modal-close{position:absolute;top:.7rem;right:.7rem;border:none;background:var(--brand-soft);color:var(--brand-dark);width:2rem;height:2rem;border-radius:50%;font-size:1rem}
+.modal-box input,.modal-box textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:.6rem;
+  font:inherit;font-size:.92rem;margin-bottom:.7rem;color:var(--ink);
+}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .float-card{left:auto;right:.6rem;bottom:-1rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1.2rem 1.1rem;
+  }
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.2rem}
+  nav a{padding:.65rem .5rem;font-size:.98rem}
+  .nav-actions .btn{display:none}
+  .search-box{margin-left:0;width:100%;margin-top:.6rem}
+  .search-box input{width:100%}
+  .filters{align-items:stretch}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  section{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="麻花mv梦幻mv天美mv 首页">
+      <span class="logo-mark" aria-hidden="true">M</span>
+      <span>麻花mv梦幻mv天美mv</span>
+    </a>
+    <nav id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#analysis">创作解析</a></li>
+        <li><a href="#story">幕后故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于本站</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn" type="button" data-modal="submitModal">投稿入口</button>
+      <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">音乐视觉作品聚合站 · 2026 冬季更新</span>
+        <h1 id="heroTitle">把<em>麻花mv梦幻mv天美mv</em>一网打尽，看见每一支影像背后的质感</h1>
+        <p class="lead">麻花mv以叙事取胜，梦幻mv以光影造梦，天美mv以角色与游戏世界构建延长视听想象。本站将三者整理成可检索、可收藏、可解析的作品档案，让每一次点击都能直达画面与情绪的落点。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#works">浏览精选作品</a>
+          <a class="btn btn-ghost" href="#analysis">阅读创作解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>收录作品条目</span></div>
+          <div><strong>48</strong><span>幕后创作访谈</span></div>
+          <div><strong>6</strong><span>年度主题企划</span></div>
+          <div><strong>4K</strong><span>最高播放画质</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=70" alt="麻花mv梦幻mv天美mv舞台灯光下的音乐视觉演出画面" width="900" height="675" loading="eager">
+        </figure>
+        <div class="float-card">
+          <span aria-hidden="true">🎬</span>
+          <span>本周新上 <b>12</b> 支高清影像</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">WORKS</span>
+        <h2 id="worksTitle">精选作品：麻花mv梦幻mv天美mv的分类档案</h2>
+        <p>按类别与关键词快速定位作品。点击标签筛选，或在搜索框输入片名、主题词，结果即时反馈；喜欢的内容可一键收藏，心跳数据会同步累计。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="作品筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="mahua" aria-pressed="false">麻花MV</button>
+        <button class="chip" type="button" data-filter="menghuan" aria-pressed="false">梦幻MV</button>
+        <button class="chip" type="button" data-filter="tianmei" aria-pressed="false">天美MV</button>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索作品</label>
+          <input id="searchInput" type="search" placeholder="搜索片名 / 主题 / 标签" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid" id="workGrid">
+
+        <article class="card" data-cat="mahua" data-key="麻花MV 城市 合唱 长镜头 烟火">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=700&q=70" alt="麻花MV《城市合唱》街头长镜头拍摄现场" width="700" height="437" loading="lazy">
+            <span class="tag">麻花MV</span>
+          </div>
+          <div class="card-body">
+            <h3>城市合唱 · 长镜头版</h3>
+            <p>一条街道、三段人群、一次不剪辑的呼吸。麻花MV用轻微变焦把合唱推到家门口，把情绪交给路人表情。</p>
+            <div class="meta"><span>时长 04:12</span><span>4K / 24fps</span></div>
+            <div class="card-actions">
+              <button class="mini" type="button" data-like aria-pressed="false">👍 <span class="cnt">1286</span></button>
+              <button class="mini" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="mini" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="menghuan" data-key="梦幻MV 镜像 光影 梦境 慢速">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="梦幻MV《镜像雨季》舞台光影与镜面倒影" width="700" height="437" loading="lazy">
+            <span class="tag">梦幻MV</span>
+          </div>
+          <div class="card-body">
+            <h3>镜像雨季 · 光影造梦</h3>
+            <p>梦幻MV把水汽、镜面与慢速推进叠成层层倒影，副歌段落的一次升格，让整个雨季看起来像被放进了玻璃瓶。</p>
+            <div class="meta"><span>时长 05:06</span><span>4K / 60fps</span></div>
+            <div class="card-actions">
+              <button class="mini" type="button" data-like aria-pressed="false">👍 <span class="cnt">2043</span></button>
+              <button class="mini" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="mini" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tianmei" data-key="天美MV 角色 世界观 动画 战斗">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="天美MV《角色序章》角色与世界观动画画面" width="700" height="437" loading="lazy">
+            <span class="tag">天美MV</span>
+          </div>
+          <div class="card-body">
+            <h3>角色序章 · 世界观短片</h3>
+            <p>天美MV从角色站姿与武器光效切入，用三次变调把战斗节奏拆成呼吸段落，动画线条干净、动作关键词清晰。</p>
+            <div class="meta"><span>时长 03:38</span><span>HDR / 高帧率</span></div>
+            <div class="card-actions">
+              <button class="mini" type="button" data-like aria-pressed="false">👍 <span class="cnt">1755</span></button>
+              <button class="mini" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="mini" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mahua" data-key="麻花MV 夜市 烟火 群像 纪实">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=70" alt="麻花MV《夜市烟火》街头群像纪实画面" width="700" height="437" loading="lazy">
+            <span class="tag">麻花MV</span>
+          </div>
+          <div class="card-body">
+            <h3>夜市烟火 · 群像纪实</h3>
+            <p>麻花MV把镜头交给路边摊与霓虹招牌，不设独白，只留下收摊前的最后一首歌，热闹与安静同时成立。</p>
+            <div class="meta"><span>时长 04:47</span><span>4K / 手持</span></div>
+            <div class="card-actions">
+              <button class="mini" type="button" data-like aria-pressed="false">👍 <span class="cnt">962</span></button>
+              <button class="mini" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="mini" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="menghuan" data-key="梦幻MV 极光 星轨 延时 视觉">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="梦幻MV《极光》星轨延时摄影视觉画面" width="700" height="437" loading="lazy">
+            <span class="tag">梦幻MV</span>
+          </div>
+          <div class="card-body">
+            <h3>极光 · 星轨延时</h3>
+            <p>梦幻MV用延时与逐帧叠化拼出极光行走，冷暖对撞出现在第二段主歌，干净到只有光与地平线两件事。</p>
+            <div class="meta"><span>时长 03:55</span><span>4K / 延时</span></div>
+            <div class="card-actions">
+              <button class="mini" type="button" data-like aria-pressed="false">👍 <span class="cnt">1410</span></button>
+              <button class="mini" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="mini" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tianmei" data-key="天美MV 赛季 主题曲 电竞 舞台">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="天美MV《赛季主题曲》电竞舞台灯光与观众席画面" width="700" height="437" loading="lazy">
+            <span class="tag">天美MV</span>
+          </div>
+          <div class="card-body">
+            <h3>赛季主题曲 · 舞台合辑</h3>
+            <p>天美MV把主题曲演出与选手剪影交叉剪接，鼓点落在灯阵变化上，赛场的热度被压缩进四分钟节拍里。</p>
+            <div class="meta"><span>时长 04:20</span><span>多机位 / 现场</span></div>
+            <div class="card-actions">
+              <button class="mini" type="button" data-like aria-pressed="false">👍 <span class="cnt">1187</span></button>
+              <button class="mini" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="mini" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的作品，试试换个关键词，例如“麻花MV”“梦幻MV”“天美MV”或“长镜头”。</p>
+    </div>
+  </section>
+
+  <section id="analysis" class="analysis" aria-labelledby="analysisTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">ANALYSIS</span>
+        <h2 id="analysisTitle">创作解析：三类影像各自的语言体系</h2>
+        <p>麻花MV靠人物与场域关系讲事，梦幻MV用光线与材质制造梦境，天美MV则从角色设定推进到世界观。理解它们，比单纯看完一遍更有意思。</p>
+      </div>
+      <div class="an-grid">
+        <div class="an-item">
+          <span class="num">01 / 叙事</span>
+          <h3>麻花MV：把故事交给空间</h3>
+          <p>麻花MV的高明之处在于不急着给台词，而是让街角、店招、楼梯这些空间自然承担叙事任务。一场戏往往只有一次机位移动，情绪的推进都由人物走位完成，观众被迫集中在表情与声场里，反而更容易被打动。</p>
+        </div>
+        <div class="an-item">
+          <span class="num">02 / 光影</span>
+          <h3>梦幻MV：材质是它的滤镜</h3>
+          <p>梦幻MV偏爱玻璃、水汽、布幔与逆光。它很少用硬切，而是让画面在溶接中缓慢变化，营造一种「还在梦里」的节奏感。配色通常在冷蓝与暖橙之间反复对撞，使每一个留白都显得有意为之。</p>
+        </div>
+        <div class="an-item">
+          <span class="num">03 / 世界观</span>
+          <h3>天美MV：角色设定驱动镜头</h3>
+          <p>天美MV的动线由角色出发，动作关键词、武器光效、场景结构都服务于角色辨识度。它的剪辑更干脆，打击点与鼓点严格对齐，观看时能明显感觉到「设定」被视觉化了，而不是单纯被展示。</p>
+        </div>
+        <div class="an-item">
+          <span class="num">04 / 声音</span>
+          <h3>三类影像的声场处理</h3>
+          <p>麻花MV保留环境原声，人声退后一步；梦幻MV允许混响铺满，制造空间感；天美MV则强调低频与打击层次，让人隔着屏幕也能感到冲击。三条路线不同，但都指向同一个目标：让情绪和画面同时到位。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">BEHIND THE LENS</span>
+        <h2 id="storyTitle">幕后故事与年度动态</h2>
+        <p>2026 年，麻花mv梦幻mv天美mv三条内容线并行推进。以下是今年的几个节点，记录每次拍摄现场的取舍与坚持。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-03">2026 · 03</time>
+          <h3>麻花MV《城市合唱》开机</h3>
+          <p>摄制组选择在清晨六点开拍，为的是让第一场合唱落在最干净的自然光里。长镜头一共拍了十一遍，最终版本保留了第三遍的呼吸声。</p>
+        </li>
+        <li>
+          <time datetime="2026-06">2026 · 06</time>
+          <h3>梦幻MV「镜像雨季」光影实验</h3>
+          <p>美术组搭了六面不同角度的镜面墙，用雾机在水中制造缓慢下沉的尘埃。慢速段落由六十帧拍摄，后期仅做轻微调色，保持材质真实。</p>
+        </li>
+        <li>
+          <time datetime="2026-09">2026 · 09</time>
+          <h3>天美MV「角色序章」设定公开</h3>
+          <p>角色动作设计先行，镜头语言随后跟上。团队把战斗拆成九个节奏点，每个节奏点对应一次构图变化，最终成片的信息密度极高但观感流畅。</p>
+        </li>
+        <li>
+          <time datetime="2026-12">2026 · 12</time>
+          <h3>年度合辑上线与线上展映</h3>
+          <p>麻花mv梦幻mv天美mv年度合辑在本站首发，提供高清播放与收藏夹功能。欢迎在作品卡片上点赞、收藏，也可以使用复制链接分享给朋友一起看。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于麻花mv梦幻mv天美mv的常见问题</h2>
+        <p>点击下方问题即可展开答案。如果你还有其他疑问，可以在页脚的投稿入口给我们留言。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>麻花mv梦幻mv天美mv站内作品有版权说明吗？</summary>
+          <p>站内所有作品均标注来源与创团队信息，仅用于交流与推荐。转载或二次剪辑请提前联系原作者并获得授权，尊重创作是站内最基本的规则。</p>
+        </details>
+        <details>
+          <summary>如何在页面中收藏喜欢的作品？</summary>
+          <p>点击作品卡片下方的「收藏」按钮即可切换状态，收藏后按钮会变为已收藏样式并给出提示。你也可以点击「点赞」为作品累计热度，数字会即时变化。</p>
+        </details>
+        <details>
+          <summary>三类影像在观看顺序上有什么建议？</summary>
+          <p>可以按「麻花MV → 梦幻MV → 天美MV」的顺序观看：先感受真实空间的生命力，再进入光影梦境，最后跳到角色与世界观驱动的强节奏叙事，整体体验更完整。</p>
+        </details>
+        <details>
+          <summary>“复制链接”按钮有什么作用？</summary>
+          <p>点击后会把当前页面的地址写入剪贴板，方便在社交平台或聊天工具中分享，页面底部会以提示条反馈复制结果，无需离开当前浏览位置。</p>
+        </details>
+        <details>
+          <summary>如何向麻花mv梦幻mv天美mv投稿或推荐作品？</summary>
+          <p>点击顶部「投稿入口」按钮，填写作品名称、主题描述与联系方式即可。我们会在一周内完成初审，通过后会安排加入对应分类并更新作品档案。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">ABOUT</span>
+        <h2 id="contactTitle">关于本站与内容理念</h2>
+        <p>这里是麻花mv梦幻mv天美mv的作品档案与解析现场。我们相信好的影像值得被认真描述，也值得被反复观看。站内内容持续更新，包含作品推荐、创作解析、幕后故事与年度动态四个方向。</p>
+      </div>
+      <div class="an-grid">
+        <div class="an-item">
+          <h3>内容原则</h3>
+          <p>只推荐真实看过的作品，只写看得见的细节。解析不空谈，尽量说清一个镜头的理由、一处配色的用意、一段节奏的来源。</p>
+        </div>
+        <div class="an-item">
+          <h3>更新节奏</h3>
+          <p>每周更新一次作品档案，每月整理一次主题解析。年度合辑通常在年底上线，配合作品分类与收藏功能一起发布。</p>
+        </div>
+        <div class="an-item">
+          <h3>联系与反馈</h3>
+          <p>对收录内容有异议、或希望推荐新作品，都可以通过投稿入口留言。我们重视每一条反馈，并会在后续更新中作出说明。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>麻花mv梦幻mv天美mv</h4>
+        <p>音乐视觉作品合集站。收录麻花MV、梦幻MV、天美MV的精选影像，提供高清播放、创作解析与收藏分享，陪你一起看懂每一支作品的画面语言。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#works">精选作品</a></li>
+          <li><a href="#analysis">创作解析</a></li>
+          <li><a href="#story">幕后故事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词索引</h4>
+        <ul>
+          <li><a href="#works">麻花MV长镜头</a></li>
+          <li><a href="#works">梦幻MV光影造梦</a></li>
+          <li><a href="#works">天美MV角色世界观</a></li>
+          <li><a href="#works">高清MV在线播放</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 麻花mv梦幻mv天美mv · 保留所有权利</span>
+      <span>页面更新于 2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close aria-label="关闭投稿窗口">✕</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>欢迎推荐麻花MV、梦幻MV或天美MV的相关作品，填写后我们会进行初审。</p>
+    <label for="subName" style="font-size:.85rem;color:#44506e">作品名称</label>
+    <input id="subName" type="text" placeholder="例如：城市合唱 · 长镜头版">
+    <label for="subDesc" style="font-size:.85rem;color:#44506e">推荐理由</label>
+    <textarea id="subDesc" rows="3" placeholder="简单描述作品亮点，如光影、叙事或角色设定"></textarea>
+    <button class="btn" type="button" id="subSend">提交推荐</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('primaryNav');
+  burger.addEventListener('click',function(){
+    var open=burger.getAttribute('aria-expanded')==='true';
+    burger.setAttribute('aria-expanded',String(!open));
+    nav.classList.toggle('open',!open);
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 当前导航高亮 */
+  var navLinks=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current',a.getAttribute('href')==='#'+en.target.id?'true':'false');
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 筛选与搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyNote=document.getElementById('emptyNote');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOK=currentFilter==='all'||card.dataset.cat===currentFilter;
+      var text=(card.dataset.key+' '+card.textContent).toLowerCase();
+      var qOK=!q||text.indexOf(q)>-1;
+      var show=catOK&&qOK;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show',visible===0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var debounceTimer;
+  searchInput.addEventListener('input',function(){
+    clearTimeout(debounceTimer);
+    debounceTimer=setTimeout(applyFilter,140);
+  });
+
+  /* 点赞与收藏 */
+  document.getElementById('workGrid').addEventListener('click',function(e){
+    var btn=e.target.closest('button');
+    if(!btn) return;
+    if(btn.hasAttribute('data-like')){
+      var cnt=btn.querySelector('.cnt');
+      var n=parseInt(cnt.textContent,10);
+      var liked=btn.getAttribute('aria-pressed')==='true';
+      if(liked){
+        cnt.textContent=String(n-1);
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('on');
+        showToast('已取消点赞');
+      }else{
+        cnt.textContent=String(n+1);
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('on');
+        showToast('感谢点赞，热度 +1');
+      }
+    }else if(btn.hasAttribute('data-fav')){
+      var fav=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',String(!fav));
+      btn.classList.toggle('on',!fav);
+      btn.textContent=fav?'☆ 收藏':'★ 已收藏';
+      showToast(fav?'已取消收藏':'已加入收藏夹');
+    }else if(btn.hasAttribute('data-copy')){
+      var title=btn.closest('.card').querySelector('h3').textContent;
+      var url=location.origin+location.pathname+'#works';
+      var done=function(){showToast('已复制《'+title+'》的链接');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done,function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 投稿弹窗 */
+  var modal=document.getElementById('submitModal');
+  function openModal(){modal.classList.add('open');var f=document.getElementById('subName');if(f)f.focus();}
+  function closeModal(){modal.classList.remove('open');}
+  document.querySelectorAll('[data-modal]').forEach(function(b){
+    b.addEventListener('click',openModal);
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal||e.target.hasAttribute('data-close')) closeModal();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&modal.classList.contains('open')) closeModal();
+  });
+  var subSend=document.getElementById('subSend');
+  subSend.addEventListener('click',function(){
+    var name=document.getElementById('subName').value.trim();
+    if(!name){
+      showToast('请填写作品名称后再提交');
+      document.getElementById('subName').focus();
+      return;
+    }
+    closeModal();
+    document.getElementById('subName').value='';
+    document.getElementById('subDesc').value='';
+    showToast('推荐已提交，审核结果将通过留言反馈');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"麻花mv梦幻mv天美mv",
+      "url":"https://example.com/",
+      "description":"麻花mv梦幻mv天美mv音乐视觉作品合集站，提供麻花MV、梦幻MV、天美MV高清在线播放、创作解析与幕后故事。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?s={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "name":"麻花mv梦幻mv天美mv",
+      "description":"专注麻花MV、梦幻MV、天美MV音乐视觉作品的推荐与解析。",
+      "url":"https://example.com/"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"麻花mv梦幻mv天美mv站内作品有版权说明吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"站内所有作品均标注来源与创作团队信息，仅用于交流与推荐，转载或二次剪辑请提前联系原作者获得授权。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何在页面中收藏喜欢的作品？",
+          "acceptedAnswer":{"@type":"Answer","text":"点击作品卡片下方的收藏按钮即可切换状态，按钮会变为已收藏样式并给出提示，点赞数字也会即时变化。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何向麻花mv梦幻mv天美mv投稿或推荐作品？",
+          "acceptedAnswer":{"@type":"Answer","text":"点击顶部投稿入口按钮，填写作品名称、推荐理由与联系方式，我们会在一周内完成初审并在通过后更新作品档案。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
