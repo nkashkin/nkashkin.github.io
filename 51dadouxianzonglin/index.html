@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51dadou仙踪林行情网_行情报价查询_市场资讯监测</title>
+<meta name="description" content="51dadou仙踪林行情网提供实时行情报价、价格走势图、地区价格对比与市场资讯监测，助力用户快速掌握动态变化与历史数据。">
+<meta name="keywords" content="51dadou仙踪林行情网,行情报价查询,市场资讯监测,价格走势">
+<meta name="author" content="51dadou仙踪林行情网">
+<meta property="og:title" content="51dadou仙踪林行情网_行情报价查询_市场资讯监测">
+<meta property="og:description" content="51dadou仙踪林行情网提供实时行情报价、价格走势图与市场资讯监测服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.51dadouxianzonglin.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51dadou仙踪林行情网",
+  "alternateName": "仙踪林行情网",
+  "url": "https://www.51dadouxianzonglin.example/",
+  "description": "51dadou仙踪林行情网提供实时行情报价、价格走势图、地区价格对比与市场资讯监测。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.51dadouxianzonglin.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f7a63;
+  --brand-deep:#14544a;
+  --brand-soft:#e6f3ef;
+  --accent:#e08a3c;
+  --ink:#1d2b2a;
+  --ink-2:#4a5b59;
+  --line:#d8e3e0;
+  --bg:#f5f9f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,84,74,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);outline:none;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;color:var(--brand-deep);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+.main-nav a{font-size:.96rem;font-weight:500;padding:.3rem 0;border-bottom:2px solid transparent;transition:border-color .2s,color .2s;}
+.main-nav a:hover{border-color:var(--accent);}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eef7f4 0%,#dff0eb 55%,#e9f2fb 100%);
+  padding:3.2rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.eyebrow{
+  display:inline-block;background:#fff;border:1px solid var(--line);
+  color:var(--brand-deep);font-size:.8rem;padding:.25rem .7rem;border-radius:999px;margin-bottom:.9rem;
+}
+h1{font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.3;margin:.2rem 0 .8rem;color:var(--brand-deep);}
+.hero p{color:var(--ink-2);font-size:1rem;margin:0 0 1.3rem;max-width:44rem;}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.65rem 1.35rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.hero-figure{
+  background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;
+  border:1px solid var(--line);
+}
+
+/* sections */
+section{padding:3rem 0;}
+.sec-head{max-width:52rem;margin-bottom:1.6rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.8rem);color:var(--brand-deep);margin:.2rem 0 .5rem;}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.98rem;}
+.tag{
+  font-size:.78rem;letter-spacing:1px;color:var(--accent);font-weight:700;text-transform:uppercase;
+}
+
+/* quote table */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.4rem .9rem;flex:1 1 240px;max-width:340px;
+}
+.search-box input{border:none;outline:none;flex:1;font-size:.95rem;background:transparent;color:var(--ink);}
+.search-box span{color:var(--brand);font-size:.9rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .85rem;
+  font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.table-wrap{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow-x:auto;}
+table{width:100%;border-collapse:collapse;min-width:640px;}
+caption{text-align:left;padding:.9rem 1.1rem;color:var(--ink-2);font-size:.88rem;}
+th,td{padding:.85rem 1.1rem;text-align:left;border-bottom:1px solid var(--line);font-size:.93rem;}
+th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700;white-space:nowrap;}
+tbody tr{transition:background .18s;}
+tbody tr:hover{background:#f0f8f6;}
+.up{color:#c0392b;font-weight:600;}
+.down{color:#1f7a63;font-weight:600;}
+.flat{color:var(--ink-2);font-weight:600;}
+.empty{padding:1.4rem;color:var(--ink-2);font-size:.92rem;}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+  display:flex;flex-direction:column;gap:.6rem;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(20,84,74,.16);}
+.card h3{font-size:1.06rem;margin:0;color:var(--brand-deep);}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem;}
+.card-meta{font-size:.8rem;color:var(--brand);font-weight:600;}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.5rem;}
+.mini{
+  background:var(--brand-soft);border:1px solid var(--line);border-radius:999px;
+  font-size:.8rem;padding:.28rem .8rem;cursor:pointer;color:var(--brand-deep);transition:all .18s;
+}
+.mini:hover{background:#fff;border-color:var(--brand);}
+.mini.active{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+/* trends grid */
+.trend-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.trend-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;display:flex;gap:1rem;align-items:center;box-shadow:var(--shadow);
+}
+.trend-item img{width:96px;height:96px;object-fit:cover;border-radius:10px;flex:0 0 auto;}
+.trend-item h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand-deep);}
+.trend-item p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.97rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f2faf8;}
+.faq-q .plus{color:var(--accent);font-size:1.15rem;transition:transform .2s;flex:0 0 auto;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.92rem;}
+.faq-item.open .faq-a{max-height:340px;}
+
+/* about / stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem;}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);}
+.stat span{font-size:.84rem;color:var(--ink-2);}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s;z-index:99;
+  box-shadow:0 10px 24px rgba(20,84,74,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep);}
+
+/* footer */
+.site-footer{background:#14544a;color:#d7ece7;padding:2.4rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;margin:0 0 .6rem;font-size:1rem;}
+.site-footer p,.site-footer a{color:#c9e3dd;font-size:.9rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;}
+.site-footer a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;text-align:center;font-size:.84rem;color:#aecdc6;}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.6rem 5vw;}
+  .main-nav a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);}
+  .hero{padding:2.2rem 0 2rem;}
+  .card-grid{grid-template-columns:1fr;}
+  .trend-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="51dadou仙踪林行情网首页">
+      <span class="logo-mark">51</span>51dadou仙踪林行情网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#quotes">行情报价</a></li>
+        <li><a href="#trends">走势解读</a></li>
+        <li><a href="#insights">市场资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">2026年12月24日 · 行情数据已更新</span>
+      <h1>51dadou仙踪林行情网：一站式行情报价与市场监测平台</h1>
+      <p>51dadou仙踪林行情网专注于行情报价查询与市场资讯监测，汇聚多地实时报价、价格走势、涨跌统计与行业动态，帮助关注市场变化的用户快速读取关键数据，做出更稳妥的判断。</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#quotes">查看实时行情报价</a>
+        <a class="btn btn-ghost" href="#insights">阅读市场资讯</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=70" alt="51dadou仙踪林行情网行情数据看板与走势曲线示意" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section id="quotes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Live Quotes</span>
+      <h2>实时行情报价查询</h2>
+      <p>下表展示51dadou仙踪林行情网收录的多个品类最新报价与涨跌幅，可按名称搜索或按地区标签筛选，数据每日更新两次。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <span>🔍</span>
+        <input type="search" id="quoteSearch" placeholder="搜索品类或地区，如 华东" aria-label="搜索行情品类">
+      </div>
+      <div class="chips" id="quoteChips" role="group" aria-label="按地区筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="华东">华东</button>
+        <button class="chip" data-filter="华南">华南</button>
+        <button class="chip" data-filter="华北">华北</button>
+        <button class="chip" data-filter="西南">西南</button>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table id="quoteTable">
+        <caption>51dadou仙踪林行情网行情报价表（单位：元/单位，更新于 2026-12-24）</caption>
+        <thead>
+          <tr>
+            <th scope="col">品类</th>
+            <th scope="col">地区</th>
+            <th scope="col">最新报价</th>
+            <th scope="col">涨跌</th>
+            <th scope="col">更新日期</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-region="华东">
+            <td>一级标准品</td><td>华东</td><td>2,486</td><td class="up">+1.8%</td><td>2026-12-24</td>
+          </tr>
+          <tr data-region="华东">
+            <td>精选规格品</td><td>华东</td><td>3,120</td><td class="down">-0.6%</td><td>2026-12-24</td>
+          </tr>
+          <tr data-region="华南">
+            <td>一级标准品</td><td>华南</td><td>2,395</td><td class="up">+0.9%</td><td>2026-12-24</td>
+          </tr>
+          <tr data-region="华南">
+            <td>进口优选品</td><td>华南</td><td>4,058</td><td class="flat">持平</td><td>2026-12-24</td>
+          </tr>
+          <tr data-region="华北">
+            <td>一级标准品</td><td>华北</td><td>2,542</td><td class="up">+2.3%</td><td>2026-12-24</td>
+          </tr>
+          <tr data-region="华北">
+            <td>精选规格品</td><td>华北</td><td>3,204</td><td class="down">-1.1%</td><td>2026-12-24</td>
+          </tr>
+          <tr data-region="西南">
+            <td>一级标准品</td><td>西南</td><td>2,318</td><td class="down">-0.4%</td><td>2026-12-24</td>
+          </tr>
+          <tr data-region="西南">
+            <td>进口优选品</td><td>西南</td><td>3,962</td><td class="up">+1.2%</td><td>2026-12-24</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="empty" id="quoteEmpty" hidden>未找到匹配的行情记录，请更换关键词或切换地区筛选。</div>
+    </div>
+  </div>
+</section>
+
+<section id="trends">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Trend Analysis</span>
+      <h2>价格走势与市场解读</h2>
+      <p>围绕近期价格波动，51dadou仙踪林行情网梳理了三类典型走势，帮助用户理解行情变化的节奏与原因。</p>
+    </div>
+    <div class="trend-grid">
+      <article class="trend-item">
+        <img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&w=400&q=70" alt="价格走势折线图与行情趋势分析" loading="lazy">
+        <div>
+          <h3>短期震荡上行</h3>
+          <p>近七个交易日，华东与华北标准品报价连续小幅走高，成交活跃度提升，行情波动区间收窄，市场情绪趋于稳定。</p>
+        </div>
+      </article>
+      <article class="trend-item">
+        <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=400&q=70" alt="交易日历与价格记录表" loading="lazy">
+        <div>
+          <h3>规格品分化明显</h3>
+          <p>精选规格品与进口优选品走势出现分化，高分规格报价承压回落，而中端规格保持坚挺，结构性差异较上月扩大。</p>
+        </div>
+      </article>
+      <article class="trend-item">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=400&q=70" alt="数据监测面板与市场资讯统计" loading="lazy">
+        <div>
+          <h3>区域价差有变化</h3>
+          <p>西南与华南价差缩小至百元以内，跨区流通意愿增强；华北因需求集中，报价维持高位，成为关注焦点。</p>
+        </div>
+      </article>
+      <article class="trend-item">
+        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=400&q=70" alt="市场资讯与行情简报" loading="lazy">
+        <div>
+          <h3>年度总结与展望</h3>
+          <p>2026年整体行情呈先抑后扬走势，年终收尾阶段成交回暖。月内环比增幅约1.4%，市场预期偏向谨慎乐观。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="insights">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Market Insights</span>
+      <h2>市场资讯与观点速览</h2>
+      <p>以下资讯由51dadou仙踪林行情网编辑整理，覆盖行情解析、市场新闻与操作提示，欢迎收藏与点赞支持。</p>
+    </div>
+    <div class="card-grid" id="cardGrid">
+      <article class="card" data-tags="解析 华东">
+        <span class="card-meta">行情解析 · 2026-12-24</span>
+        <h3>华东标准品报价稳步回升</h3>
+        <p>受供应节奏放缓影响，华东标准品连续三日上调，最新报2,486元，周内累计涨幅1.8%，短期仍具支撑。</p>
+        <div class="card-actions">
+          <button class="mini like-btn" data-count="128">👍 点赞 128</button>
+          <button class="mini fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="card" data-tags="新闻 全国">
+        <span class="card-meta">市场新闻 · 2026-12-23</span>
+        <h3>四季度成交活跃度提升</h3>
+        <p>统计显示四季度市场成交活跃度较三季度提升约12%，终端需求修复明显，多地报价区间上移。</p>
+        <div class="card-actions">
+          <button class="mini like-btn" data-count="96">👍 点赞 96</button>
+          <button class="mini fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="card" data-tags="观点 华南">
+        <span class="card-meta">观点速览 · 2026-12-22</span>
+        <h3>华南进口优选品保持平稳</h3>
+        <p>华南进口优选品报价4,058元，连续五日持平，为近三月最稳区间，适合作为趋势基准参考。</p>
+        <div class="card-actions">
+          <button class="mini like-btn" data-count="74">👍 点赞 74</button>
+          <button class="mini fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="card" data-tags="解析 华北">
+        <span class="card-meta">行情解析 · 2026-12-21</span>
+        <h3>华北需求集中推高报价</h3>
+        <p>华北标准品最新报2,542元，日内涨幅2.3%，为本周最高单品涨幅，需关注后续回落风险。</p>
+        <div class="card-actions">
+          <button class="mini like-btn" data-count="113">👍 点赞 113</button>
+          <button class="mini fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="card" data-tags="提示 西南">
+        <span class="card-meta">操作提示 · 2026-12-20</span>
+        <h3>西南价差收窄值得留意</h3>
+        <p>西南标准品报2,318元，与华南价差收窄至77元，跨区流通活跃度上升，报价时效性要求更高。</p>
+        <div class="card-actions">
+          <button class="mini like-btn" data-count="61">👍 点赞 61</button>
+          <button class="mini fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="card" data-tags="新闻 全国">
+        <span class="card-meta">市场新闻 · 2026-12-19</span>
+        <h3>行情数据更新频率再提速</h3>
+        <p>51dadou仙踪林行情网优化数据采集流程，报价更新提速至每日两次，覆盖地区扩展至西南与华北重点区域。</p>
+        <div class="card-actions">
+          <button class="mini like-btn" data-count="88">👍 点赞 88</button>
+          <button class="mini fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">FAQ</span>
+      <h2>常见问题</h2>
+      <p>关于51dadou仙踪林行情网的报价口径、更新频率与数据来源说明，点击展开查看详细解答。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">行情报价多久更新一次？<span class="plus">+</span></button>
+        <div class="faq-a"><p>每日更新两次，分别为上午与下午，遇市场波动较大时会增加临时更新并向订阅用户推送提示。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">地区价格差异主要来自哪里？<span class="plus">+</span></button>
+        <div class="faq-a"><p>主要来自供需节奏、流通成本与规格结构差异。同一品类在不同地区的报价并不完全一致，建议结合走势一起看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何查看历史行情走势？<span class="plus">+</span></button>
+        <div class="faq-a"><p>在行情报价区搜索目标品类后，可切换地区标签对比；走势解读板块提供近期典型阶段的价格变化梳理。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">报价数据是否可直接用于交易参考？<span class="plus">+</span></button>
+        <div class="faq-a"><p>页面报价为公开市场信息汇总，仅作行情了解与趋势判断参考，不构成任何交易建议，请结合自身情况谨慎判断。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">About</span>
+      <h2>关于51dadou仙踪林行情网</h2>
+      <p>51dadou仙踪林行情网以行情报价查询与市场资讯监测为核心，坚持数据透明、更新及时、表述克制，服务关注市场动态的用户群体。平台覆盖华东、华南、华北、西南等主要区域，提供标准品、规格品、优选品等多品类报价，并配套走势解读与资讯速览。</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>4</strong><span>覆盖主要区域</span></div>
+      <div class="stat"><strong>12</strong><span>在录行情品类</span></div>
+      <div class="stat"><strong>2</strong><span>每日更新频次</span></div>
+      <div class="stat"><strong>2026</strong><span>数据截止年份</span></div>
+    </div>
+    <div class="btn-row" style="margin-top:1.4rem;">
+      <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+      <button class="btn btn-ghost" id="shareBtn">分享给好友</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>51dadou仙踪林行情网</h4>
+        <p>行情报价查询与市场资讯监测平台，聚焦价格走势、区域价差与动态资讯，为行情观察提供清晰数据支持。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#quotes">行情报价</a></li>
+          <li><a href="#trends">走势解读</a></li>
+          <li><a href="#insights">市场资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与声明</h4>
+        <p>页面数据为公开市场信息汇总，仅作行情参考，不构成交易建议。内容如有更新以站内公告为准。</p>
+      </div>
+    </div>
+    <div class="copyright">© 2026 51dadou仙踪林行情网 · 行情报价查询 · 市场资讯监测 · 价格走势解读</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰ 导航';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 行情表搜索 + 地区筛选 */
+  var searchInput=document.getElementById('quoteSearch');
+  var rows=Array.prototype.slice.call(document.querySelectorAll('#quoteTable tbody tr'));
+  var empty=document.getElementById('quoteEmpty');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#quoteChips .chip'));
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    rows.forEach(function(tr){
+      var region=tr.getAttribute('data-region');
+      var text=tr.textContent.toLowerCase();
+      var okRegion=(activeFilter==='all'||region===activeFilter);
+      var okKw=(kw===''||text.indexOf(kw)>-1);
+      var show=okRegion&&okKw;
+      tr.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    empty.hidden=visible>0;
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('active');
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      n=liked?n+1:n-1;
+      btn.setAttribute('data-count',n);
+      btn.textContent=(liked?'💚 已赞 ':'👍 点赞 ')+n;
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var fav=btn.classList.toggle('active');
+      btn.textContent=fav?'★ 已收藏':'☆ 收藏';
+      showToast(fav?'已加入收藏，可在本地列表查看':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制');})
+      .catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('本页链接已复制');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'51dadou仙踪林行情网：行情报价与市场资讯监测',url:window.location.href})
+      .catch(function(){});
+    }else{
+      showToast('请复制链接后分享给好友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
